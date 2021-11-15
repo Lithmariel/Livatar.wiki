@@ -8,6 +8,6 @@ For those unfamiliar, Github works somewhat similarly to a wiki, where anyone ca
 Livatar means Live Avatar, such as those used with 2D or 3D face-tracked models.
 
 ## Resourcebase
-*[[Assets]] - Asset lists for 2D, 3D, Audio and Overlay resources.
-*[[Tutorials]] - List of tutorials and guides
-*[[Software]] - Information on softwares for creation of assets, streaming and face and body-tracking.
+* [[Assets]] - Asset lists for 2D, 3D, Audio and Overlay resources.
+* [[Tutorials]] - List of tutorials and guides
+* [[Software]] - Information on softwares for creation of assets, streaming and face and body-tracking.
