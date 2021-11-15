@@ -1,8 +1,16 @@
 # Linktree for assets:
 
 ## 3D
-[[3D/Textures]]
+[[Models]]
+[[Model accessories]]
+[[Objects]]
+[[Textures]]
 
 ## 2D
+[[Backgrounds]]
+[[Items]]
+[[Clothing]]
 
 ## Audio
+[[Musics]]
+[[Sound effects]]
