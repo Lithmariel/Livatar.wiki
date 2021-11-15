@@ -4,6 +4,8 @@
 # 3D
 ## 3D models creation
 ## 3D models tracking
+# Video
+## Video editing software
 # Audio
 ## Audio software
 # Streaming tools
